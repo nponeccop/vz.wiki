@@ -49,3 +49,7 @@
 Там 100500 докладов, вот по пункту "сложные UI требуют особого подхода к MVC". Это обзор всего что было налеплено прогрессивного с момента создания фейсбуком Реакта в 2013 году:
 
 https://dl.dropboxusercontent.com/u/561580/conferences/2016.12%20Clojure%20eXchange.pdf
+
+# Front-end
+
+https://risingstars2016.js.org/
