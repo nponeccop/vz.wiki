@@ -55,3 +55,7 @@ https://dl.dropboxusercontent.com/u/561580/conferences/2016.12%20Clojure%20eXcha
 # Front-end
 
 https://risingstars2016.js.org/
+
+# Time Series Storage and Visualization
+
+- https://hn.algolia.com/?query=time%20series&sort=byPopularity&prefix&page=0&dateRange=all&type=story
